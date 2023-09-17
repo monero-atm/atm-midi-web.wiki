@@ -1,0 +1,5 @@
+At our project, we cater to cryptocurrency enthusiasts, local businesses, and tourists who are keen on having secure, quick, and easy access to Monero transactions. Our customers are in search of a more private way to conduct cryptocurrency transactions, without the complications of dealing with banks or online exchanges.
+
+We are stepping into the cryptocurrency financial services market, a niche within the broader fintech and self-service kiosk industry. Our ATMs, powered by open kiosk protocols, offer an unprecedented level of transparency and security, providing a user-friendly interface for smooth transactions.
+
+Our primary benefit lies in enhancing user privacy, a cornerstone of Monero's philosophy. Additionally, we offer quick and straightforward transactions, saving users significant time compared to traditional methods. By setting up our ATMs in local businesses, we not only provide a valuable service but also boost local economies by attracting more foot traffic to hosting establishments.
