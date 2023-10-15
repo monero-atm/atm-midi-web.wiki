@@ -6,5 +6,5 @@
 6. **AML**:
 7. **p2p**:
 8. **Custodial wallet**:
-9. **DEX**:
+9. **DEX**: Decentralized exchange.
 10. **Financial surveillance**:
