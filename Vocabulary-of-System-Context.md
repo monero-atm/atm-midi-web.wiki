@@ -1,0 +1,4 @@
+- **CEX**: Or Centralized Exchange is a business that specializes in helping make transactions happen between two parties.
+- **Currency pair**: Refers to an exchange rate between two currencies eg. Monero and Euro.
+- **TX**: Incoming or outgoing cryptocurrency transaction.
+- **Confirmation**: A safe-guard against double-spend attacks used in Monero cryptocurrency. Funds are locked until 10 confirmations.
