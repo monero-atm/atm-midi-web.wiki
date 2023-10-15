@@ -1,9 +1,0 @@
-- Stage 2
-  - Context diagram
-  - Rich picture
-  - Elevator pitch
-  - Vocabulary of system context
-- Stage 3
-  - Users and their characteristics
-  - Business use case diagram
-  - ER diagram
