@@ -14,4 +14,4 @@
 
 # Entity Relationship (ER) diagram
 
-_**Soon InsaAllah!**_
+![ER diagram](https://github.com/monero-atm/atm-web/assets/85624705/5c53cff9-ceba-43a3-a590-550f04885d74)
