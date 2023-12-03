@@ -64,33 +64,34 @@ As we illustrated in https://github.com/monero-atm/atm-web/wiki/Stage-4.
 ## Activity Diagrams
 ### QR code encoded wallet transmission
 #### Basic
-![](https://hedgedoc.digilol.net/uploads/f13d729a-69f4-42f8-85d9-f524460558ba.png)
+![](https://hedgedoc.digilol.net/uploads/17bedc55-a8ce-4c00-baa5-3738208e954f.png)
 
 #### Alternate
 Describing "Timeout" scenario.
-![](https://hedgedoc.digilol.net/uploads/9e5af002-ee80-44f5-8cb0-797eb72148d2.png)
+![](https://hedgedoc.digilol.net/uploads/f273f837-2863-4c5b-ae06-382e5f6595e1.png)
 
 #### Exceptional
 
 Describing invalid QR and URI flows. This graph also includes previous scenarios.
 
-![](https://hedgedoc.digilol.net/uploads/13699030-6e3c-4e21-a89c-f6b4c50b155f.png)
+![](https://hedgedoc.digilol.net/uploads/181c0c3a-cd5c-44e0-b6d4-2ff801f91fbf.png)
 
 ### Deposit Cash in Exchange of Monero
 #### Basic
-![](https://hedgedoc.digilol.net/uploads/535ed3a9-c4d3-4c3a-9535-a830b8385779.png)
+![](https://hedgedoc.digilol.net/uploads/a6658055-dda5-4425-b963-60d083741004.png)
 
 #### Alternate
 Describing "QR code shortcut". 
-![](https://hedgedoc.digilol.net/uploads/f2ab36e2-f6d0-401f-a7b5-3e61624e4863.png)
+![](https://hedgedoc.digilol.net/uploads/ef16bf6e-6116-4ace-b9de-807c542c5cf0.png)
 
 #### Exceptional
 Alternate flow + all exceptions.
-![](https://hedgedoc.digilol.net/uploads/bf88a159-a662-4134-b50b-1cae78c86926.png)
+![](https://hedgedoc.digilol.net/uploads/5bdb4129-fc83-435a-9e7a-2c84efd96967.png)
 
 # Stage 3
 ## Activity Diagram
-![](https://hedgedoc.digilol.net/uploads/108de216-f415-46e4-8697-5f818c08b0c2.png)
+![](https://hedgedoc.digilol.net/uploads/33864966-a612-464c-88c8-cb17572e0aaa.png)
+
 
 # Stage 4
 ## Functional Requirements
