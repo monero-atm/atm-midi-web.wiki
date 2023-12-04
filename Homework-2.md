@@ -40,19 +40,21 @@
 ### ATM interface
 
 https://www.figma.com/file/EoVJtWNybbd5o5HVKvxqZU/Monero-ATM?type=design&node-id=0%3A1&mode=design&t=GgF2YUjOURBZ41Le-1
-#### Screenshots:
+
+## Screenshots:
+
 ![](https://hedgedoc.digilol.net/uploads/620f5e14-2494-4009-8cdd-245eba45b4a6.png)
-#### OR
+### **OR**
 ![](https://hedgedoc.digilol.net/uploads/45f59368-8be9-457f-9fc4-3bc07a078112.png)
-#### AFTER
+### **AFTER**
 ![](https://hedgedoc.digilol.net/uploads/eac9009e-f4e5-4f7e-87e5-159b554537a4.png)
-#### OR
+### **OR**
 ![](https://hedgedoc.digilol.net/uploads/0146bb4b-f113-423f-9b06-a086fa9ea0cc.png)
-#### AFTER
+### **AFTER**
 ![](https://hedgedoc.digilol.net/uploads/1c089e6d-6747-4923-9a26-e97534c2aa81.png)
-#### AFTER
+### **AFTER**
 ![](https://hedgedoc.digilol.net/uploads/d09c47e3-1bfb-4b82-89e7-aaa175958bca.png)
-#### OR
+### **OR**
 ![](https://hedgedoc.digilol.net/uploads/095c15bf-bb78-4fed-aa7f-9a0abb82b474.png)
 
 
