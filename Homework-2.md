@@ -40,7 +40,7 @@
 ### ATM interface
 
 https://www.figma.com/file/EoVJtWNybbd5o5HVKvxqZU/Monero-ATM?type=design&node-id=0%3A1&mode=design&t=GgF2YUjOURBZ41Le-1
-Screenshot:
+#### Screenshots:
 ![](https://hedgedoc.digilol.net/uploads/620f5e14-2494-4009-8cdd-245eba45b4a6.png)
 #### OR
 ![](https://hedgedoc.digilol.net/uploads/45f59368-8be9-457f-9fc4-3bc07a078112.png)
@@ -57,8 +57,9 @@ Screenshot:
 
 
 ### Admin Panel
-Live demo: https://atm-admin.metronero.com/
-Gallery:
+#### Live demo: https://atm-admin.metronero.com/
+#### Gallery:
+
 ![](https://hedgedoc.digilol.net/uploads/97fa39a2-dd09-4a61-a033-6589e8c7bdb3.png)
 ![](https://hedgedoc.digilol.net/uploads/70061737-42f1-4498-9854-63aede9db745.png)
 ![](https://hedgedoc.digilol.net/uploads/3129f5a9-9008-4a80-9a95-397aab8a27d3.png)
