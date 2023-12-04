@@ -41,7 +41,20 @@
 
 https://www.figma.com/file/EoVJtWNybbd5o5HVKvxqZU/Monero-ATM?type=design&node-id=0%3A1&mode=design&t=GgF2YUjOURBZ41Le-1
 Screenshot:
-![](https://hedgedoc.digilol.net/uploads/7b9daa89-2e5f-4781-9da6-e2a176760fc5.png)
+![](https://hedgedoc.digilol.net/uploads/620f5e14-2494-4009-8cdd-245eba45b4a6.png)
+#### OR
+![](https://hedgedoc.digilol.net/uploads/45f59368-8be9-457f-9fc4-3bc07a078112.png)
+#### AFTER
+![](https://hedgedoc.digilol.net/uploads/eac9009e-f4e5-4f7e-87e5-159b554537a4.png)
+#### OR
+![](https://hedgedoc.digilol.net/uploads/0146bb4b-f113-423f-9b06-a086fa9ea0cc.png)
+#### AFTER
+![](https://hedgedoc.digilol.net/uploads/1c089e6d-6747-4923-9a26-e97534c2aa81.png)
+#### AFTER
+![](https://hedgedoc.digilol.net/uploads/d09c47e3-1bfb-4b82-89e7-aaa175958bca.png)
+#### OR
+![](https://hedgedoc.digilol.net/uploads/095c15bf-bb78-4fed-aa7f-9a0abb82b474.png)
+
 
 ### Admin Panel
 Live demo: https://atm-admin.metronero.com/
@@ -64,39 +77,72 @@ As we illustrated in https://github.com/monero-atm/atm-web/wiki/Stage-4.
 ## Activity Diagrams
 ### QR code encoded wallet transmission
 #### Basic
+
 ![](https://hedgedoc.digilol.net/uploads/17bedc55-a8ce-4c00-baa5-3738208e954f.png)
 
 #### Alternate
-Describing "Timeout" scenario.
+##### Describing "Timeout" scenario.
+
 ![](https://hedgedoc.digilol.net/uploads/f273f837-2863-4c5b-ae06-382e5f6595e1.png)
 
 #### Exceptional
 
-Describing invalid QR and URI flows. This graph also includes previous scenarios.
+##### Describing invalid QR and URI flows. This graph also includes previous scenarios.
 
 ![](https://hedgedoc.digilol.net/uploads/181c0c3a-cd5c-44e0-b6d4-2ff801f91fbf.png)
 
 ### Deposit Cash in Exchange of Monero
 #### Basic
+
 ![](https://hedgedoc.digilol.net/uploads/a6658055-dda5-4425-b963-60d083741004.png)
 
 #### Alternate
-Describing "QR code shortcut". 
+##### Describing "QR code shortcut". 
+
 ![](https://hedgedoc.digilol.net/uploads/ef16bf6e-6116-4ace-b9de-807c542c5cf0.png)
 
 #### Exceptional
-Alternate flow + all exceptions.
+##### Alternate flow + all exceptions.
+
 ![](https://hedgedoc.digilol.net/uploads/5bdb4129-fc83-435a-9e7a-2c84efd96967.png)
 
 # Stage 3
 ## Activity Diagram
+
 ![](https://hedgedoc.digilol.net/uploads/33864966-a612-464c-88c8-cb17572e0aaa.png)
 
 
 # Stage 4
 ## Functional Requirements
 
+![](https://hedgedoc.digilol.net/uploads/1b3b7c01-6b0a-49fa-a7a1-f49bd2c43f87.png)
+
+![](https://hedgedoc.digilol.net/uploads/9fa17fe2-f4e8-4b1a-a958-21e8b8201265.png)
+
+![](https://hedgedoc.digilol.net/uploads/b32e8eaa-175f-43a3-baf2-69caa960c61b.png)
+
+![](https://hedgedoc.digilol.net/uploads/764eb722-8d6e-4b04-9763-d38d38bed7de.png)
+
+![](https://hedgedoc.digilol.net/uploads/8400fb0b-579e-4e6f-9067-c53e960d26a3.png)
+
+![](https://hedgedoc.digilol.net/uploads/166a70bc-e458-4022-88bf-c04a0d2cbcb1.png)
+
+![](https://hedgedoc.digilol.net/uploads/ad8fbfd7-1e30-44e3-b640-c93502f1a31b.png)
+
+![](https://hedgedoc.digilol.net/uploads/fe383949-d35f-40a4-9239-4a58030a98fa.png)
+
+![](https://hedgedoc.digilol.net/uploads/1f3b183c-d805-4c8e-b0cf-be3aabff60ba.png)
+
+![](https://hedgedoc.digilol.net/uploads/83a2d1f8-fca7-4177-ba55-ebc995b73a73.png)
+
 
 ## Non-functional Requirements
 
+![](https://hedgedoc.digilol.net/uploads/77c60fc9-d181-42e4-a088-414bf335933c.png)
+
+![](https://hedgedoc.digilol.net/uploads/56c8e798-9d45-42df-9ecb-ac7fe01f0e42.png)
+
+![](https://hedgedoc.digilol.net/uploads/b5f1c825-eadf-428d-83b7-1e0811426768.png)
+
+![](https://hedgedoc.digilol.net/uploads/7e103b7e-eb79-4b78-81c2-a32cf38e341c.png)
 
